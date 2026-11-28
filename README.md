@@ -6,7 +6,7 @@ misses a care. Add your pets, check off each care as you do it, track
 vaccinations and weight, and ask kind pet-care questions in plain words.
 
 **Figma design:** https://www.figma.com/design/e33tI2ZizXwo2ALnAqXsZG
-**Live web app:** coming soon — the live link will be added here once deployed.
+**Live web app:** https://petpal-phi-ashen.vercel.app
 **License:** MIT — Copyright (c) 2026 Aryanmouli Cherupalli
 
 ## Who it helps
